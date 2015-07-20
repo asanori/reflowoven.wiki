@@ -18,6 +18,8 @@
 
 [[こちらの方|http://masahirosuzuka.hatenablog.com/]]が作成されたソースを元にしています。
 
+WDTのソースは[[こちらの方|http://radiopench.blog96.fc2.com/]]のものをそのまま使用しています。
+
 追加したボタンとスタートボタンで操作を行います。
 m2tklibはシリアルポートでのエミュレートをサポートしていますので、
 
